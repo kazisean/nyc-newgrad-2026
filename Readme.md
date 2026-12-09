@@ -10,12 +10,12 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
-| [🔥 NVIDIA](https://simplify.jobs/c/NVIDIA?utm_source=GHList&utm_medium=company) | AI and Quant Devtech Engineer New Grad 🎓 | California, NYC | [Simplify](https://simplify.jobs/p/2c0f820f-97a7-45ec-a07f-bd36b10cb00b?utm_source=GHList) | 5d |
-| [Parallel Web Systems](https://simplify.jobs/c/Parallel-Web-Systems?utm_source=GHList&utm_medium=company) | Early Career Software Engineer - Developer Experience | Palo Alto, CA, SF, NYC | [Simplify](https://simplify.jobs/p/6237ff2d-7436-4949-9292-43ad6ca97359?utm_source=GHList) | 13d |
-| [Secureframe](https://simplify.jobs/c/Secureframe?utm_source=GHList&utm_medium=company) | Software Engineer New Grad | NYC | [Simplify](https://simplify.jobs/p/99cd5349-8e9e-40e3-966e-f41ccfd17d61?utm_source=GHList) | 17d |
-| [Kira Learning](https://simplify.jobs/c/Kira-Learning?utm_source=GHList&utm_medium=company) | Software Engineer Entry Level | SF, NYC | [Simplify](https://simplify.jobs/p/00d1d6f1-5e80-44eb-8ad7-81cda1883638?utm_source=GHList) | 20d |
-| [🔥 Salesforce](https://simplify.jobs/c/Salesforce?utm_source=GHList&utm_medium=company) | Software Engineer New Grad | 7 locationsPalo Alto, CA, Seattle, WA, Indianapolis, IN, SF, Dallas, TX, NYC, Bellevue, WA | [Simplify](https://simplify.jobs/p/5d1a3f0e-ab9b-430a-affb-25361ff9d644?utm_source=GHList) | 27d |
-| ↳ | Software Engineering AMTS New Grad | 7 locationsPalo Alto, CA, Seattle, WA, Indianapolis, IN, SF, Dallas, TX, NYC, Bellevue, WA | [Simplify](https://simplify.jobs/p/c274d687-71f7-4484-8ae0-52884c72e8f8?utm_source=GHList) | 27d |
+| [🔥 NVIDIA](https://simplify.jobs/c/NVIDIA?utm_source=GHList&utm_medium=company) | AI and Quant Devtech Engineer New Grad 🎓 | California, NYC | [Simplify](https://simplify.jobs/p/2c0f820f-97a7-45ec-a07f-bd36b10cb00b?utm_source=GHList) | 6d |
+| [Parallel Web Systems](https://simplify.jobs/c/Parallel-Web-Systems?utm_source=GHList&utm_medium=company) | Early Career Software Engineer - Developer Experience | Palo Alto, CA, SF, NYC | [Simplify](https://simplify.jobs/p/6237ff2d-7436-4949-9292-43ad6ca97359?utm_source=GHList) | 14d |
+| [Secureframe](https://simplify.jobs/c/Secureframe?utm_source=GHList&utm_medium=company) | Software Engineer New Grad | NYC | [Simplify](https://simplify.jobs/p/99cd5349-8e9e-40e3-966e-f41ccfd17d61?utm_source=GHList) | 18d |
+| [Kira Learning](https://simplify.jobs/c/Kira-Learning?utm_source=GHList&utm_medium=company) | Software Engineer Entry Level | SF, NYC | [Simplify](https://simplify.jobs/p/00d1d6f1-5e80-44eb-8ad7-81cda1883638?utm_source=GHList) | 21d |
+| [🔥 Salesforce](https://simplify.jobs/c/Salesforce?utm_source=GHList&utm_medium=company) | Software Engineer New Grad | 7 locationsPalo Alto, CA, Seattle, WA, Indianapolis, IN, SF, Dallas, TX, NYC, Bellevue, WA | [Simplify](https://simplify.jobs/p/5d1a3f0e-ab9b-430a-affb-25361ff9d644?utm_source=GHList) | 28d |
+| ↳ | Software Engineering AMTS New Grad | 7 locationsPalo Alto, CA, Seattle, WA, Indianapolis, IN, SF, Dallas, TX, NYC, Bellevue, WA | [Simplify](https://simplify.jobs/p/c274d687-71f7-4484-8ae0-52884c72e8f8?utm_source=GHList) | 28d |
 | [Ande](https://simplify.jobs/c/Ande?utm_source=GHList&utm_medium=company) | Software Engineer – Early Career - AI | NYC | [Simplify](https://simplify.jobs/p/1b06d46c-1d95-462b-a362-76624d029916?utm_source=GHList) | 1mo |
 | [StubHub](https://simplify.jobs/c/StubHub?utm_source=GHList&utm_medium=company) | Software Engineer New Grad - Consumer Experience | NYC | [Simplify](https://simplify.jobs/p/b6f8c62c-4d2c-44f5-8147-cca845fe05d3?utm_source=GHList) | 1mo |
 | [🔥 Amazon](https://simplify.jobs/c/Amazon?utm_source=GHList&utm_medium=company) | Software Development Engineer 1 Early Career - Annapurna Labs | 4 locationsSeattle, WA, Austin, TX, NYC, Cupertino, CA | [Simplify](https://simplify.jobs/p/2b5665cf-ffeb-4c91-adce-7d9357641676?utm_source=GHList) | 1mo |
@@ -37,7 +37,6 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | [Hyphenate](https://simplify.jobs/c/Hyphenate?utm_source=GHList&utm_medium=company) | Software Engineer New Grad | NYC | [Simplify](https://simplify.jobs/p/63acbea3-5828-4315-8daa-d1b33d6b868c?utm_source=GHList) | 3mo |
 | [🔥 Google](https://simplify.jobs/c/Google?utm_source=GHList&utm_medium=company) | Software Engineer Early Career - Multiple Teams 🎓 | 12 locationsMadison, WI, Seattle, WA, Austin, TX, LA, Raleigh, NC, San Bruno, CA, Durham, NC, Kirkland, WA, NYC, Sunnyvale, CA, Mountain View, CA, Atlanta, GA | [Simplify](https://simplify.jobs/p/b462559b-c917-4db0-a92b-9bd0c90f0f33?utm_source=GHList) | 3mo |
 | [Bags](https://simplify.jobs/c/Bags-Fm?utm_source=GHList&utm_medium=company) | Junior Full Stack Engineer | NYC | [Simplify](https://simplify.jobs/p/6ef65b3e-529f-48bb-af67-4e9f1f51bfbd?utm_source=GHList) | 3mo |
-| [Crowe](https://simplify.jobs/c/Crowe?utm_source=GHList&utm_medium=company) | Machine Learning Software Engineer 1 | 36 locationsLexington, KY, Boston, MA, Indianapolis, IN, Houston, TX, Louisville, KY, Knoxville, TN, Nashville, TN, Washington, DC, SF, Austin, TX, Cleveland, OH, LA, Tampa, FL, San Jose, CA, Livingston, NJ, Grand Rapids, MI, Miami, FL, Dallas, TX, The Woodlands, TX, Plano, TX, Boca Raton, FL, Chicago, IL, Tallahassee, FL, Charlotte, NC, Oakbrook Terrace, IL, Burlington, VT, Sacramento, CA, Columbus, OH, Hartford, CT, Springfield, IL, NYC, Denver, CO, Fort Wayne, IN, South Bend, IN, Sarasota, FL, Costa Mesa, CA | [Simplify](https://simplify.jobs/p/3df6994b-faea-4585-a01c-50090660e390?utm_source=GHList) | 3mo |
 | [Bridger](https://simplify.jobs/c/c3939657-7662-4446-8f09-44707fee4020?utm_source=GHList&utm_medium=company) | Early Career Product Engineer | NYC | [Simplify](https://simplify.jobs/p/e2dbbfb0-5164-4098-99ba-6fc554978c24?utm_source=GHList) | 4mo |
 | [Rollout](https://simplify.jobs/c/3af95605-441c-4ac0-b6cb-a91d29050ba8?utm_source=GHList&utm_medium=company) | Founding Software Engineer | Louisville, KY, NYC | [Simplify](https://simplify.jobs/p/69aff88e-4f1d-437a-82b3-be6100ddd3ea?utm_source=GHList) | 4mo |
 | [InstaLILY](https://simplify.jobs/c/InstaLILY?utm_source=GHList&utm_medium=company) | Software Engineer 1 - General | SF, NYC | [Simplify](https://simplify.jobs/p/67937ffc-14b5-4231-9e62-9a4f13dd11c2?utm_source=GHList) | 4mo |
@@ -46,7 +45,19 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | [🔥 Palantir](https://simplify.jobs/c/Palantir?utm_source=GHList&utm_medium=company) | Software Engineer New Grad | NYC | [Simplify](https://simplify.jobs/p/0a14e404-4828-4af4-bb63-2fb23a5a061f?utm_source=GHList) | 5mo |
 | ↳ | Forward Deployed Software Engineer New Grad - Commercial | NYC | [Simplify](https://simplify.jobs/p/fef271f0-0395-41e1-bc64-b0f2f454e58f?utm_source=GHList) | 5mo |
 | ↳ | Forward Deployed Software Engineer New Grad | NYC | [Simplify](https://simplify.jobs/p/1f6bee99-9cca-467c-a0b3-899d61139a03?utm_source=GHList) | 5mo |
+| **SpaceX** | Software Engineer, Thermal & Fluid Analysis | Remote | [Apply](https://go.vansh.nyc/1VM?s=A) | Dec 09 |
+| **Salesforce** | New Grad 2027: AI Builder | San Francisco, CA, Chicago, IL, New York, NY | [Apply](https://go.vansh.nyc/1VP?s=A) | Dec 09 |
+| **Rivian** | New Grad 2027: AI Platform, Autonomy | Palo Alto, CA | [Apply](https://go.vansh.nyc/1VO?s=A) | Dec 09 |
+| **NewsBreak** | New Grad: Data Infrastructure Engineer | Mountain View, CA | [Apply](https://go.vansh.nyc/1VB?s=A) | Dec 09 |
+| **NewsBreak** | New Grad: Data Infra Engineer | Mountain View, CA | [Apply](https://go.vansh.nyc/1VA?s=A) | Dec 09 |
+| **ManTech** | Junior Data Analyst 🇺🇸 | Sterling, VA | [Apply](https://go.vansh.nyc/1VS?s=A) | Dec 09 |
+| **HireHawk** | Junior Backend Software Engineer | Remote | [Apply](https://go.vansh.nyc/1VN?s=A) | Dec 09 |
+| **ByteDance** | New Grad 2027: Software Engineer (GPU Resource Efficiency) | San Jose, CA | [Apply](https://go.vansh.nyc/1VE?s=A) | Dec 09 |
+| **ByteDance** | New Grad 2027: Software Engineer (GPU Resource Efficiency) | Seattle, WA | [Apply](https://go.vansh.nyc/1VF?s=A) | Dec 09 |
 | **Silna Health** | AI Deployment Analyst | New York, NY | [Apply](https://go.vansh.nyc/1UW?s=A) | Dec 08 |
+| **Peraton** | New Grad 2027: Software Engineer Associate | Herndon, VA | [Apply](https://go.vansh.nyc/1Vo?s=A) | Dec 08 |
+| **Pathward** | Software Engineer I | Remote | [Apply](https://go.vansh.nyc/1V6?s=A) | Dec 08 |
+| **Intel** | Design Verification Engineer | Santa Clara, CA | [Apply](https://go.vansh.nyc/1V1?s=A) | Dec 08 |
 | **Hpe Simplivity** | Cloud Engineer | Sunnyvale, CA | [Apply](https://go.vansh.nyc/1US?s=A) | Dec 08 |
 | **Dell Technologies** | New Grad 2027: ISG Software Engineer 1 | Hopkinton, MA | [Apply](https://go.vansh.nyc/1UM?s=A) | Dec 08 |
 | **WSP** | Data Science | San Francisco, CA | [Apply](https://go.vansh.nyc/1U2?s=A) | Dec 07 |
@@ -57,6 +68,7 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | **Nebo** | Full Stack Engineering | Atlanta, GA | [Apply](https://go.vansh.nyc/1Ud?s=A) | Dec 07 |
 | **Microsoft** | New Grad 2027: Software Engineering, CoreAI | Remote | [Apply](https://go.vansh.nyc/1TU?s=A) | Dec 07 |
 | **CCT** | Systems Consultant | Tulsa, OK | [Apply](https://go.vansh.nyc/1Uc?s=A) | Dec 07 |
+| **Astera Labs** | New Grad 2027: Platform Software Diagnostics Engineer | San Jose, CA | [Apply](https://go.vansh.nyc/1VI?s=A) | Dec 07 |
 | **Armstrong World Industries** | Junior Data Analyst | Lancaster, PA | [Apply](https://go.vansh.nyc/1Us?s=A) | Dec 07 |
 | **NetApp** | Software Engineer, Systems | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/1Tz?s=A) | Dec 06 |
 | **NetApp** | Software Engineer, Cloud | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/1TA?s=A) | Dec 06 |
@@ -71,7 +83,6 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | **Applied Materials** | Software Engineer | Santa Clara, CA | [Apply](https://go.vansh.nyc/1Tv?s=A) | Dec 04 |
 | **Amazon** | Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, CA | [Apply](https://go.vansh.nyc/1SG?s=A) | Dec 04 |
 | **10 NetScout** | Software Development Engineer (Master's) | – Westford, MA | [Apply](https://go.vansh.nyc/1Ti?s=A) | Dec 04 |
-| **SoFi** | Software Engineer, Data Platform (Master's) | Seattle, WA | [Apply](https://go.vansh.nyc/1Sn?s=A) | Dec 03 |
 | **Relativity Space** | Software Engineer I | Long Beach, CA | [Apply](https://go.vansh.nyc/1RN?s=A) | Dec 03 |
 | **Quora** | New Grad: Full Stack Software Engineer | Remote | [Apply](https://go.vansh.nyc/1PV?s=A) | Dec 03 |
 | **PayPal** | New Grad 2027: Machine Learning Engineer | San Jose, CA | [Apply](https://go.vansh.nyc/1RZ?s=A) | Dec 03 |
@@ -492,7 +503,6 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | **NVIDIA** | Architecture Energy Modeling Engineer (Master's) | Santa Clara, CA | [Apply](https://go.vansh.nyc/11p?s=A) | Oct 30 |
 | **NVIDIA** | GPU Verification Engineer | Westford, MA | [Apply](https://go.vansh.nyc/11q?s=A) | Oct 30 |
 | **NVIDIA** | Applied Systems Engineering Rotation Engineer | Santa Clara, CA | [Apply](https://go.vansh.nyc/11r?s=A) | Oct 30 |
-| **Johns Hopkins APL** | New Grad 2027: Software Systems Engineer | Laurel, MD | [Apply](https://go.vansh.nyc/10j?s=A) | Oct 30 |
 | **Intel** | New Grad: Software Application Development Engineer | Hillsboro, OR, Phoenix, AZ | [Apply](https://go.vansh.nyc/11c?s=A) | Oct 30 |
 | **Broadcom** | New Grad: Physical Design Engineer, ASIC Products Division (APD) (Master's) | San Jose, CA | [Apply](https://go.vansh.nyc/123?s=A) | Oct 30 |
 | **Broadcom** | Physical Design Engineer, ASIC Products Division (Master's) | San Jose, CA | [Apply](https://go.vansh.nyc/124?s=A) | Oct 30 |
@@ -651,7 +661,6 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | **Recidiviz** | Data Analyst | Remote | [Apply](https://go.vansh.nyc/Ik?s=A) | Sep 30 |
 | **iManage** | Applied AI Engineer | Chicago, IL | [Apply](https://go.vansh.nyc/Hz?s=A) | Sep 30 |
 | **Atlassian** | New Grad 2027: Data Scientist (Master's) | Seattle, WA | [Apply](https://go.vansh.nyc/1tY?s=A) | Sep 30 |
-| **Infinitive** | Technology Consultant | McLean, VA | [Apply](https://go.vansh.nyc/1tX?s=A) | Sep 29 |
 | **Sim** | Forward Deployed Engineer | San Francisco, CA | [Apply](https://go.vansh.nyc/L8?s=A) | Sep 25 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad 2027: Neural Engineer | Laurel, MD | [Apply](https://go.vansh.nyc/L9?s=A) | Sep 25 |
 | **Caesars Entertainment** | New Grad 2027: Data Analyst 1, Rotational Program | Las Vegas, NV | [Apply](https://go.vansh.nyc/Lb?s=A) | Sep 25 |
@@ -672,7 +681,6 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | **SingleStore** | Software Engineer | Remote | [Apply](https://go.vansh.nyc/Ko?s=A) | Sep 20 |
 | **RELX** | Software Engineer | Alpharetta, GA | [Apply](https://go.vansh.nyc/Km?s=A) | Sep 20 |
 | **RELX** | New Grad 2027: Software Engineer | Boca Raton, FL | [Apply](https://go.vansh.nyc/Kn?s=A) | Sep 20 |
-| **PMG** | AI & Software Engineering 🛂 | Dallas, TX | [Apply](https://go.vansh.nyc/Kj?s=A) | Sep 20 |
 | **NOV** | New Grad 2027: Associate Software Engineer, Pathway | Houston, TX | [Apply](https://go.vansh.nyc/Ki?s=A) | Sep 20 |
 | **Meow** | Software Engineer 🛂 | New York, NY | [Apply](https://go.vansh.nyc/Kh?s=A) | Sep 20 |
 | **Mechanize** | Junior Software Engineer | San Francisco, CA | [Apply](https://go.vansh.nyc/Kg?s=A) | Sep 20 |
@@ -712,7 +720,6 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | **Scale AI** | Software Engineer | San Francisco, CA | [Apply](https://go.vansh.nyc/Ni?s=A) | Sep 04 |
 | **Rovisys** | New Grad 2027: Engineer/Developer | Aurora, OH | [Apply](https://go.vansh.nyc/Ii?s=A) | Sep 04 |
 | **Rovisys** | New Grad 2027: Engineer/Developer | Carlsbad, CA | [Apply](https://go.vansh.nyc/Ij?s=A) | Sep 04 |
-| **Makai Labs** | Forward Deployed AI Analyst 🛂 | New York, NY | [Apply](https://go.vansh.nyc/NR?s=A) | Sep 04 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad 2027: Systems & Software Engineer, Multi-Domain Mission Planning Development 🇺🇸 | Laurel, MD | [Apply](https://go.vansh.nyc/NQ?s=A) | Sep 04 |
 | **DoorDash** | New Grad 2027: Software Engineer I | **5 locations**Los Angeles, CA, New York, NY, San Francisco, CA, Sunnyvale, CA, Seattle, WA | [Apply](https://go.vansh.nyc/Nh?s=A) | Sep 04 |
 | **Applied Intuition** | New Grad 2027: Cybersecurity Software Engineer | Sunnyvale, CA | [Apply](https://go.vansh.nyc/O8?s=A) | Sep 04 |
@@ -878,4 +885,4 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | **Softheon** | Software Engineer I - Membership | Remote, United States | [Apply](https://go.vansh.nyc/iG?s=A) | Apr 12 |
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | [Apply](https://go.vansh.nyc/ig?s=A) | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | [Apply](https://go.vansh.nyc/i2?s=A) | Mar 31 |
-| Legora AB | Legal Data Analyst - NYC | New York City, NY | [Apply](https://jobs.ashbyhq.com/legora/0573a49e-e33c-44d4-9d53-d73f2eaed8d3) | 6d |
+| Legora AB | Legal Data Analyst - NYC | New York City, NY | [Apply](https://jobs.ashbyhq.com/legora/0573a49e-e33c-44d4-9d53-d73f2eaed8d3) | 7d |

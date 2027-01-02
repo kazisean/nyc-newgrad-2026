@@ -10,12 +10,12 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
-| ↳ | AI Software Engineer New Grad | NYC | [Simplify](https://simplify.jobs/p/27871362-11f9-4c55-9985-92178f11b1a3?utm_source=GHList) | 1d |
-| ↳ | Entry Level Back End Developer | Poughkeepsie, NY | [Simplify](https://simplify.jobs/p/d07ef26a-a384-4037-8679-db8b775437c3?utm_source=GHList) | 6d |
-| [🔥 Amazon](https://simplify.jobs/c/Amazon?utm_source=GHList&utm_medium=company) | Software Engineer Early Career - AWS Data Services | 5 locationsBoston, MA, Seattle, WA, Austin, TX, Arlington County, Arlington, VA, NYC | [Simplify](https://simplify.jobs/p/f611ea58-154b-46b4-b432-75ce50130362?utm_source=GHList) | 9d |
-| [Gauntlet Networks](https://simplify.jobs/c/Gauntlet-Networks?utm_source=GHList&utm_medium=company) | Software Engineer – Early Career | 5 locationsSF, LA, Remote in USA, NYC, Remote in Canada | [Simplify](https://simplify.jobs/p/81fd4aa4-8dc3-46fd-986a-9b247deedee5?utm_source=GHList) | 14d |
-| [Capgemini](https://simplify.jobs/c/Capgemini?utm_source=GHList&utm_medium=company) | Junior AI-Native Software Engineer | NYC, Atlanta, GA | [Simplify](https://simplify.jobs/p/9e8cb023-db8b-4685-9ad8-992b79b5d934?utm_source=GHList) | 17d |
-| [🔥 NVIDIA](https://simplify.jobs/c/NVIDIA?utm_source=GHList&utm_medium=company) | AI and Quant Devtech Engineer New Grad 🎓 | California, NYC | [Simplify](https://simplify.jobs/p/2c0f820f-97a7-45ec-a07f-bd36b10cb00b?utm_source=GHList) | 29d |
+| ↳ | AI Software Engineer New Grad | NYC | [Simplify](https://simplify.jobs/p/27871362-11f9-4c55-9985-92178f11b1a3?utm_source=GHList) | 2d |
+| ↳ | Entry Level Back End Developer | Poughkeepsie, NY | [Simplify](https://simplify.jobs/p/d07ef26a-a384-4037-8679-db8b775437c3?utm_source=GHList) | 7d |
+| [🔥 Amazon](https://simplify.jobs/c/Amazon?utm_source=GHList&utm_medium=company) | Software Engineer Early Career - AWS Data Services | 5 locationsBoston, MA, Seattle, WA, Austin, TX, Arlington County, Arlington, VA, NYC | [Simplify](https://simplify.jobs/p/f611ea58-154b-46b4-b432-75ce50130362?utm_source=GHList) | 10d |
+| [Gauntlet Networks](https://simplify.jobs/c/Gauntlet-Networks?utm_source=GHList&utm_medium=company) | Software Engineer – Early Career | 5 locationsSF, LA, Remote in USA, NYC, Remote in Canada | [Simplify](https://simplify.jobs/p/81fd4aa4-8dc3-46fd-986a-9b247deedee5?utm_source=GHList) | 15d |
+| [Capgemini](https://simplify.jobs/c/Capgemini?utm_source=GHList&utm_medium=company) | Junior AI-Native Software Engineer | NYC, Atlanta, GA | [Simplify](https://simplify.jobs/p/9e8cb023-db8b-4685-9ad8-992b79b5d934?utm_source=GHList) | 18d |
+| [🔥 NVIDIA](https://simplify.jobs/c/NVIDIA?utm_source=GHList&utm_medium=company) | AI and Quant Devtech Engineer New Grad 🎓 | California, NYC | [Simplify](https://simplify.jobs/p/2c0f820f-97a7-45ec-a07f-bd36b10cb00b?utm_source=GHList) | 1mo |
 | [Parallel Web Systems](https://simplify.jobs/c/Parallel-Web-Systems?utm_source=GHList&utm_medium=company) | Early Career Software Engineer - Developer Experience | Palo Alto, CA, SF, NYC | [Simplify](https://simplify.jobs/p/6237ff2d-7436-4949-9292-43ad6ca97359?utm_source=GHList) | 1mo |
 | [Secureframe](https://simplify.jobs/c/Secureframe?utm_source=GHList&utm_medium=company) | Software Engineer New Grad | NYC | [Simplify](https://simplify.jobs/p/99cd5349-8e9e-40e3-966e-f41ccfd17d61?utm_source=GHList) | 1mo |
 | [Kira Learning](https://simplify.jobs/c/Kira-Learning?utm_source=GHList&utm_medium=company) | Software Engineer Entry Level | SF, NYC | [Simplify](https://simplify.jobs/p/00d1d6f1-5e80-44eb-8ad7-81cda1883638?utm_source=GHList) | 1mo |
@@ -40,12 +40,14 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | [🔥 Google](https://simplify.jobs/c/Google?utm_source=GHList&utm_medium=company) | Software Engineer Early Career - Multiple Teams 🎓 | 12 locationsMadison, WI, Seattle, WA, Austin, TX, LA, Raleigh, NC, San Bruno, CA, Durham, NC, Kirkland, WA, NYC, Sunnyvale, CA, Mountain View, CA, Atlanta, GA | [Simplify](https://simplify.jobs/p/b462559b-c917-4db0-a92b-9bd0c90f0f33?utm_source=GHList) | 4mo |
 | [Bags](https://simplify.jobs/c/Bags-Fm?utm_source=GHList&utm_medium=company) | Junior Full Stack Engineer | NYC | [Simplify](https://simplify.jobs/p/6ef65b3e-529f-48bb-af67-4e9f1f51bfbd?utm_source=GHList) | 4mo |
 | [InstaLILY](https://simplify.jobs/c/InstaLILY?utm_source=GHList&utm_medium=company) | Software Engineer 1 - General | SF, NYC | [Simplify](https://simplify.jobs/p/67937ffc-14b5-4231-9e62-9a4f13dd11c2?utm_source=GHList) | 5mo |
-| [Citadel](https://simplify.jobs/c/Citadel?utm_source=GHList&utm_medium=company) | Software Engineer – University Graduate | 4 locationsGreenwich, CT, Houston, TX, Miami, FL, NYC | [Simplify](https://simplify.jobs/p/410b28b6-b357-4b72-9480-bad83701b4cb?utm_source=GHList) | 5mo |
+| [Citadel](https://simplify.jobs/c/Citadel?utm_source=GHList&utm_medium=company) | Software Engineer – University Graduate | 4 locationsGreenwich, CT, Houston, TX, Miami, FL, NYC | [Simplify](https://simplify.jobs/p/410b28b6-b357-4b72-9480-bad83701b4cb?utm_source=GHList) | 6mo |
 | ↳ | Software Engineer New Grad - Defense | NYC | [Simplify](https://simplify.jobs/p/645100d8-0e6e-414b-aa7c-96ecb3ea36e4?utm_source=GHList) | 6mo |
 | ↳ | Software Engineer New Grad | NYC | [Simplify](https://simplify.jobs/p/0a14e404-4828-4af4-bb63-2fb23a5a061f?utm_source=GHList) | 6mo |
 | ↳ | Forward Deployed Software Engineer New Grad - Commercial | NYC | [Simplify](https://simplify.jobs/p/fef271f0-0395-41e1-bc64-b0f2f454e58f?utm_source=GHList) | 6mo |
 | ↳ | Forward Deployed Software Engineer New Grad | NYC | [Simplify](https://simplify.jobs/p/1f6bee99-9cca-467c-a0b3-899d61139a03?utm_source=GHList) | 6mo |
 | **Medical Mutual of Ohio** | New Grad 2027: Software Developer 1 | Brooklyn, OH | [Apply](https://go.vansh.nyc/2dX?s=A) | Jan 01 |
+| **SBM Management Services** | IT Security Analyst | Saint Louis, MO | [Apply](https://go.vansh.nyc/2e6?s=A) | Dec 31 |
+| **Advantive** | Software Engineer, AI Applications | Pittsburgh, PA | [Apply](https://go.vansh.nyc/2e7?s=A) | Dec 31 |
 | **Together AI** | New Grad 2027: Software Engineer | San Francisco, CA | [Apply](https://go.vansh.nyc/2cS?s=A) | Dec 30 |
 | **Mujin** | Robotics Software Engineer I, Integration (Master's) | Suwanee, GA | [Apply](https://go.vansh.nyc/2d8?s=A) | Dec 30 |
 | **MITRE** | Modeling and Simulation Engineer - Associate 🇺🇸 | McLean, VA | [Apply](https://go.vansh.nyc/2dt?s=A) | Dec 30 |
@@ -75,7 +77,6 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | **Huntington Ingalls Industries** | Software Engineer | Annapolis Junction, MD | [Apply](https://go.vansh.nyc/2aA?s=A) | Dec 26 |
 | **Huntington Ingalls Industries** | Associate Software Engineer | Columbia, MD | [Apply](https://go.vansh.nyc/2aB?s=A) | Dec 26 |
 | **Great American Insurance Group** | New Grad 2027: Associate Data Scientist 🛂 | Richfield, OH | [Apply](https://go.vansh.nyc/2bl?s=A) | Dec 26 |
-| **Clera** | Founding Member of Technical Staff, Research Engineer, Pre-training | San Francisco, CA | [Apply](https://go.vansh.nyc/2b3?s=A) | Dec 26 |
 | **Lockheed Martin** | Software Engineer - Modeling & Simulation, RMS Core (Master's) 🇺🇸 | Mt Laurel Township, NJ | [Apply](https://go.vansh.nyc/29Q?s=A) | Dec 25 |
 | **Manufacturers and Traders Trust** | New Grad 2027: Technology Development Program, Cloud Platform Engineering | Buffalo, NY | [Apply](https://go.vansh.nyc/2bm?s=A) | Dec 24 |
 | **Amazon** | New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning | Seattle, WA | [Apply](https://go.vansh.nyc/28W?s=A) | Dec 24 |
@@ -104,7 +105,6 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | **Teradyne** | Software Engineer, Compute Test | Agoura Hills, CA | [Apply](https://go.vansh.nyc/26q?s=A) | Dec 19 |
 | **City of New York** | Data Analyst, Data Analytics and Reporting | New York, NY | [Apply](https://go.vansh.nyc/26i?s=A) | Dec 19 |
 | **AssetMark** | Junior Calculations Software Engineer | Austin, TX | [Apply](https://go.vansh.nyc/26Y?s=A) | Dec 19 |
-| **University of South Florida** | Statistical Data Analyst (Master's) | Tampa, FL | [Apply](https://go.vansh.nyc/29u?s=A) | Dec 18 |
 | **TriNet** | Associate Front-End Developer | Remote, Atlanta, GA | [Apply](https://go.vansh.nyc/25I?s=A) | Dec 18 |
 | **SpaceX** | Software Engineer, Human Data | Palo Alto, CA | [Apply](https://go.vansh.nyc/24R?s=A) | Dec 18 |
 | **Scotiabank** | Associate AI Engineer | Dallas, TX | [Apply](https://go.vansh.nyc/258?s=A) | Dec 18 |
@@ -942,14 +942,14 @@ Use this repository to keep track of software, tech, CS, PM, and quant new grad 
 | **Softheon** | Software Engineer I - Membership | Remote, United States | [Apply](https://go.vansh.nyc/iG?s=A) | Apr 12 |
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | [Apply](https://go.vansh.nyc/ig?s=A) | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | [Apply](https://go.vansh.nyc/i2?s=A) | Mar 31 |
-| City of New York | Computer Associate - Software - Level I | New York City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662126-computer-associate-software-level-i?oga=true) | 1d |
-| AHRC New York City | Community Transition Developer - Disability Services - Manhattan | Manhattan, NY | [Apply](https://jobs.smartrecruiters.com/AHRCNYC1/744000168609162-community-transition-developer-disability-services-manhattan?oga=true) | 8d |
-| City of New York | Software Engineer | New York City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550471-software-engineer?oga=true) | 12d |
-| City of New York | Financial Database Developer | Queens, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389856-financial-database-developer?oga=true) | 20d |
-| Affirm | Software Engineer - Early Career - NYC | New York City, NY | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | 86d |
-| City of New York | Data Scientist | New York City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017623916-data-scientist?oga=true) | 6d |
-| City of New York | Data Analyst - Data Analytics and Reporting | New York City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550521-data-analyst-data-analytics-and-reporting?oga=true) | 12d |
-| City of New York | Research Scientist for Life Course Epidemiology - World Trade Center Health Registry | Long Island City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333426-research-scientist-for-life-course-epidemiology-world-trade-center-health-registry?oga=true) | 22d |
-| City of New York | Data Engineer - Bureau of Data Technology & Strategy | Long Island City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017332916-data-engineer-bureau-of-data-technology-strategy?oga=true) | 22d |
-| City of New York | Research Scientist for Disaster Epidemiology - World Trade Center Health Registry | Long Island City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333446-research-scientist-for-disaster-epidemiology-world-trade-center-health-registry?oga=true) | 22d |
-| Dow Jones | Audience Data Analyst - Opinion | New York City, NY | [Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/NYC---1211-Ave-of-the-Americas/Audience-Data-Analyst--Opinion_Job_Req_56415) | 51d |
+| City of New York | Computer Associate - Software - Level I | New York City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662126-computer-associate-software-level-i?oga=true) | 2d |
+| AHRC New York City | Community Transition Developer - Disability Services - Manhattan | Manhattan, NY | [Apply](https://jobs.smartrecruiters.com/AHRCNYC1/744000168609162-community-transition-developer-disability-services-manhattan?oga=true) | 9d |
+| City of New York | Software Engineer | New York City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550471-software-engineer?oga=true) | 13d |
+| City of New York | Financial Database Developer | Queens, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389856-financial-database-developer?oga=true) | 21d |
+| Affirm | Software Engineer - Early Career - NYC | New York City, NY | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | 87d |
+| City of New York | Exemptions Data Analyst | New York City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682976-exemptions-data-analyst?oga=true) | 0d |
+| City of New York | Data Scientist | New York City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017623916-data-scientist?oga=true) | 7d |
+| City of New York | Data Analyst - Data Analytics and Reporting | New York City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550521-data-analyst-data-analytics-and-reporting?oga=true) | 13d |
+| City of New York | Research Scientist for Disaster Epidemiology - World Trade Center Health Registry | Long Island City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333446-research-scientist-for-disaster-epidemiology-world-trade-center-health-registry?oga=true) | 23d |
+| City of New York | Research Scientist for Life Course Epidemiology - World Trade Center Health Registry | Long Island City, NY | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333426-research-scientist-for-life-course-epidemiology-world-trade-center-health-registry?oga=true) | 23d |
+| Dow Jones | Audience Data Analyst - Opinion | New York City, NY | [Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/NYC---1211-Ave-of-the-Americas/Audience-Data-Analyst--Opinion_Job_Req_56415) | 52d |
